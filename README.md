@@ -4,7 +4,6 @@
 
 A powerful desktop application that provides real-time translation between over 100 languages with both text and speech capabilities. Built with Python and PySide6.
 
-![Screenshot](screenshot.png) <!-- Add a screenshot later -->
 
 ## ✨ Features
 
