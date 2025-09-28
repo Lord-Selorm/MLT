@@ -1,0 +1,6 @@
+googletrans==4.0.0-rc1
+gTTS==2.3.2
+SpeechRecognition==3.10.0
+PySide6==6.5.2
+pygame==2.5.2
+python-dotenv==1.0.0
